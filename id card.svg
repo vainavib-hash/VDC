@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   sodipodi:docname="id card.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.68862935"
+     inkscape:cx="396.43968"
+     inkscape:cy="561.25984"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#c8ab37;fill-opacity:0.771429;stroke:#000000;stroke-width:0.264999;stroke-linecap:round;stroke-linejoin:bevel"
+       id="rect1"
+       width="136.78137"
+       height="186.72961"
+       x="37.269077"
+       y="43.032341" />
+    <rect
+       style="fill:#ff0000;fill-opacity:0.771429;stroke:#000000;stroke-width:0.195096;stroke-linecap:round;stroke-linejoin:bevel"
+       id="rect2"
+       width="136.46704"
+       height="45.791759"
+       x="37.234135"
+       y="42.997379" />
+    <path
+       style="fill:#c8c4b7;fill-opacity:1;stroke:#000000;stroke-width:0.264999;stroke-linecap:round;stroke-linejoin:bevel"
+       id="path2"
+       sodipodi:type="arc"
+       sodipodi:cx="112.19146"
+       sodipodi:cy="117.18629"
+       sodipodi:rx="26.895212"
+       sodipodi:ry="26.895212"
+       sodipodi:start="0.017453293"
+       sodipodi:end="6.2831853"
+       sodipodi:arc-type="slice"
+       d="M 139.08258,117.65567 A 26.895212,26.895212 0 0 1 111.83941,144.07919 26.895212,26.895212 0 0 1 85.297272,116.95158 26.895212,26.895212 0 0 1 112.30881,90.291331 26.895212,26.895212 0 0 1 139.08667,117.18629 H 112.19146 Z" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11.9299px;font-family:Bahnschrift;-inkscape-font-specification:Bahnschrift;writing-mode:lr-tb;direction:ltr;fill:#1a1a1a;fill-opacity:1;stroke:#000000;stroke-width:0.280046;stroke-linecap:round;stroke-linejoin:bevel"
+       x="74.291267"
+       y="67.162743"
+       id="text3"
+       transform="scale(1.059656,0.94370248)"><tspan
+         sodipodi:role="line"
+         id="tspan3"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Bahnschrift;-inkscape-font-specification:Bahnschrift;fill:#1a1a1a;stroke-width:0.280047"
+         x="74.291267"
+         y="67.162743">school name</tspan><tspan
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Bahnschrift;-inkscape-font-specification:Bahnschrift;fill:#1a1a1a;stroke-width:0.280047"
+         x="74.291267"
+         y="82.075119"
+         id="tspan5">  address </tspan></text>
+    <rect
+       style="fill:#1a1a1a;fill-opacity:1;stroke:#000000;stroke-width:0.225395;stroke-linecap:round;stroke-linejoin:bevel"
+       id="rect3"
+       width="47.29834"
+       height="8.1081676"
+       x="37.633499"
+       y="109.09792" />
+    <rect
+       style="fill:#1a1a1a;fill-opacity:1;stroke:#000000;stroke-width:0.195445;stroke-linecap:round;stroke-linejoin:bevel"
+       id="rect4"
+       width="35.417549"
+       height="7.7539015"
+       x="138.66768"
+       y="109.46717" />
+    <rect
+       style="fill:#f9f9f9;fill-opacity:1;stroke:#000000;stroke-width:0.276838;stroke-linecap:round;stroke-linejoin:bevel"
+       id="rect5"
+       width="106.61617"
+       height="72.605232"
+       x="62.633343"
+       y="147.92958"
+       ry="9.9896507" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.7702px;font-family:Bahnschrift;-inkscape-font-specification:Bahnschrift;writing-mode:lr-tb;direction:ltr;fill:#1a1a1a;fill-opacity:1;stroke:#000000;stroke-width:0.252823;stroke-linecap:round;stroke-linejoin:bevel"
+       x="66.486549"
+       y="162.42558"
+       id="text6"
+       transform="scale(0.97715586,1.0233782)"><tspan
+         sodipodi:role="line"
+         id="tspan6"
+         style="fill:#1a1a1a;stroke-width:0.252824"
+         x="66.486549"
+         y="162.42558">name           : </tspan><tspan
+         sodipodi:role="line"
+         style="fill:#1a1a1a;stroke-width:0.252824"
+         x="66.486549"
+         y="175.88834"
+         id="tspan7">class &amp; sec  :</tspan><tspan
+         sodipodi:role="line"
+         style="fill:#1a1a1a;stroke-width:0.252824"
+         x="66.486549"
+         y="189.35109"
+         id="tspan8">rollno           :</tspan><tspan
+         sodipodi:role="line"
+         style="fill:#1a1a1a;stroke-width:0.252824"
+         x="66.486549"
+         y="202.81383"
+         id="tspan9">address        :</tspan></text>
+    <rect
+       style="fill:#501616;fill-opacity:1;stroke:#000000;stroke-width:0.314667;stroke-linecap:round;stroke-linejoin:bevel"
+       id="rect9"
+       width="14.550591"
+       height="186.67995"
+       x="37.293915"
+       y="43.057175" />
+  </g>
+</svg>
